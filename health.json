@@ -1,348 +1,356 @@
 {
- "updated_at": "2026-12-18 22:36:44",
+ "updated_at": "2026-12-18 22:39:12",
  "keywords": [
   "海贼王",
   "药屋少女的呢喃"
  ],
  "candidate_count": 180,
  "ok_count": 42,
- "rule_count": 42,
+ "rule_count": 43,
  "rules": {
   "7sefun": {
    "ok": true,
-   "ms": 328,
+   "ms": 397,
    "hits": 16,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "official"
-  },
-  "gpjda": {
-   "ok": true,
-   "ms": 475,
-   "hits": 35,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "moonci": {
    "ok": true,
-   "ms": 655,
+   "ms": 629,
    "hits": 4,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "mgnacg": {
    "ok": true,
-   "ms": 673,
+   "ms": 735,
    "hits": 2,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
-  "triomi-haixingdmx": {
+  "gpjda": {
    "ok": true,
-   "ms": 813,
-   "hits": 24,
+   "ms": 741,
+   "hits": 35,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "HyperionHXH-triomi-anime-rules"
+   "last_ok_ts": 1797604752,
+   "source": "official"
   },
   "aafun": {
    "ok": true,
-   "ms": 830,
+   "ms": 776,
    "hits": 2,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
+   "source": "official"
+  },
+  "omofun": {
+   "ok": true,
+   "ms": 950,
+   "hits": 24,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "dalvdm": {
    "ok": true,
-   "ms": 979,
+   "ms": 967,
    "hits": 20,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "dm84": {
    "ok": true,
-   "ms": 1008,
+   "ms": 979,
    "hits": 5,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "mdzy": {
    "ok": true,
-   "ms": 1021,
+   "ms": 1051,
    "hits": 7,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "JHeyzo-KazumiRules"
   },
   "yishijie": {
    "ok": true,
-   "ms": 1037,
+   "ms": 1068,
    "hits": 5,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "official"
-  },
-  "blbl": {
-   "ok": true,
-   "ms": 1052,
-   "hits": 16,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "cyfz": {
    "ok": true,
-   "ms": 1185,
+   "ms": 1135,
    "hits": 15,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
-  "guangsu": {
+  "triomi-haixingdmx": {
    "ok": true,
-   "ms": 1245,
-   "hits": 12,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "JHeyzo-KazumiRules"
-  },
-  "age": {
-   "ok": true,
-   "ms": 1321,
+   "ms": 1260,
    "hits": 24,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "official"
-  },
-  "tvtfun": {
-   "ok": true,
-   "ms": 1365,
-   "hits": 3,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "official"
+   "last_ok_ts": 1797604752,
+   "source": "HyperionHXH-triomi-anime-rules"
   },
   "yhdmat": {
    "ok": true,
-   "ms": 1468,
+   "ms": 1366,
    "hits": 24,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "violetACER-kazumirules"
   },
-  "ant": {
+  "blbl": {
    "ok": true,
-   "ms": 1478,
-   "hits": 10,
+   "ms": 1540,
+   "hits": 16,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "风车动漫": {
    "ok": true,
-   "ms": 1533,
+   "ms": 1573,
    "hits": 21,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "ChopDream-kazumi-rules"
+  },
+  "tvtfun": {
+   "ok": true,
+   "ms": 1594,
+   "hits": 3,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604752,
+   "source": "official"
+  },
+  "guangsu": {
+   "ok": true,
+   "ms": 1609,
+   "hits": 12,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604752,
+   "source": "JHeyzo-KazumiRules"
+  },
+  "age": {
+   "ok": true,
+   "ms": 1612,
+   "hits": 24,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604752,
+   "source": "official"
   },
   "fcdm": {
    "ok": true,
-   "ms": 1595,
+   "ms": 1706,
    "hits": 21,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "official"
-  },
-  "girigirilove": {
-   "ok": true,
-   "ms": 1666,
-   "hits": 3,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "official"
-  },
-  "baimao": {
-   "ok": true,
-   "ms": 1945,
-   "hits": 24,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "1hani-me": {
    "ok": true,
-   "ms": 1985,
+   "ms": 1715,
    "hits": 29,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "xmy707-kazumi-rules"
   },
-  "omofun": {
+  "baimao": {
    "ok": true,
-   "ms": 2435,
+   "ms": 1854,
    "hits": 24,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
-  "mxdm": {
+  "ant": {
    "ok": true,
-   "ms": 2642,
-   "hits": 12,
+   "ms": 2136,
+   "hits": 10,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
+   "source": "official"
+  },
+  "girigirilove": {
+   "ok": true,
+   "ms": 2296,
+   "hits": 3,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "dmghg": {
    "ok": true,
-   "ms": 3755,
+   "ms": 2569,
    "hits": 192,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
+  },
+  "mxdm": {
+   "ok": true,
+   "ms": 3163,
+   "hits": 12,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604752,
+   "source": "official"
+  },
+  "囧次元": {
+   "ok": true,
+   "ms": 264,
+   "hits": 20,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604752,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "哔咪动漫": {
+   "ok": true,
+   "ms": 454,
+   "hits": 6,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604752,
+   "source": "Kazumi-Plus-Rules"
   },
   "次元城": {
    "ok": true,
-   "ms": 541,
+   "ms": 483,
    "hits": 7,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
   "月之祠": {
    "ok": true,
-   "ms": 551,
+   "ms": 626,
    "hits": 4,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "囧次元": {
-   "ok": true,
-   "ms": 564,
-   "hits": 20,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "sorani": {
-   "ok": true,
-   "ms": 678,
-   "hits": 19,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604604,
-   "source": "official"
-  },
-  "哔咪动漫": {
-   "ok": true,
-   "ms": 708,
-   "hits": 6,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
   "青空次元": {
    "ok": true,
-   "ms": 795,
+   "ms": 710,
    "hits": 19,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
   "橘子动漫": {
    "ok": true,
-   "ms": 837,
+   "ms": 812,
    "hits": 2,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
   "大千视界": {
    "ok": true,
-   "ms": 896,
+   "ms": 964,
    "hits": 20,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
   "路漫漫": {
    "ok": true,
-   "ms": 1024,
+   "ms": 1032,
    "hits": 20,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
   "量子资源": {
    "ok": true,
-   "ms": 1209,
+   "ms": 1118,
    "hits": 20,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
-  "zakoway": {
+  "sorani": {
    "ok": true,
-   "ms": 1300,
-   "hits": 20,
+   "ms": 1265,
+   "hits": 19,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "official"
   },
   "次元方舟": {
    "ok": true,
-   "ms": 1323,
+   "ms": 1324,
    "hits": 10,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
   "bilfun": {
    "ok": true,
-   "ms": 1402,
+   "ms": 1384,
    "hits": 10,
    "kw_ok": 2,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
+  },
+  "zakoway": {
+   "ok": true,
+   "ms": 1415,
+   "hits": 20,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604752,
+   "source": "official"
+  },
+  "ani-girigirilove-com": {
+   "ok": true,
+   "ms": 890,
+   "hits": 1,
+   "kw_ok": 1,
+   "last_ok_ts": 1797604752,
+   "source": "xmy707-kazumi-rules"
   },
   "animoe": {
    "ok": true,
-   "ms": 1130,
+   "ms": 1231,
    "hits": 2,
    "kw_ok": 1,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "violetACER-kazumirules"
-  },
-  "akianime": {
-   "ok": true,
-   "ms": 3418,
-   "hits": 10,
-   "kw_ok": 1,
-   "last_ok_ts": 1797604604,
-   "source": "official"
   },
   "aniwatch": {
    "ok": true,
-   "ms": 909,
+   "ms": 1062,
    "hits": 3,
    "kw_ok": 1,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
   "animoe动漫": {
    "ok": true,
-   "ms": 1416,
+   "ms": 1162,
    "hits": 2,
    "kw_ok": 1,
-   "last_ok_ts": 1797604604,
+   "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
+  },
+  "akianime": {
+   "ok": false,
+   "ms": 3418,
+   "hits": 10,
+   "kw_ok": 0,
+   "last_ok_ts": 1797604604,
+   "source": "official"
   }
  }
 }
