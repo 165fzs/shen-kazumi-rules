@@ -1,29 +1,13 @@
 {
- "updated_at": "2026-12-18 22:39:12",
+ "updated_at": "2026-12-18 23:44:19",
  "keywords": [
   "海贼王",
   "药屋少女的呢喃"
  ],
  "candidate_count": 180,
- "ok_count": 42,
- "rule_count": 43,
+ "ok_count": 17,
+ "rule_count": 22,
  "rules": {
-  "7sefun": {
-   "ok": true,
-   "ms": 397,
-   "hits": 16,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
-  "moonci": {
-   "ok": true,
-   "ms": 629,
-   "hits": 4,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
   "mgnacg": {
    "ok": true,
    "ms": 735,
@@ -36,14 +20,6 @@
    "ok": true,
    "ms": 741,
    "hits": 35,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
-  "aafun": {
-   "ok": true,
-   "ms": 776,
-   "hits": 2,
    "kw_ok": 2,
    "last_ok_ts": 1797604752,
    "source": "official"
@@ -64,14 +40,6 @@
    "last_ok_ts": 1797604752,
    "source": "official"
   },
-  "dm84": {
-   "ok": true,
-   "ms": 979,
-   "hits": 5,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
   "mdzy": {
    "ok": true,
    "ms": 1051,
@@ -79,14 +47,6 @@
    "kw_ok": 2,
    "last_ok_ts": 1797604752,
    "source": "JHeyzo-KazumiRules"
-  },
-  "yishijie": {
-   "ok": true,
-   "ms": 1068,
-   "hits": 5,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
   },
   "cyfz": {
    "ok": true,
@@ -96,14 +56,6 @@
    "last_ok_ts": 1797604752,
    "source": "official"
   },
-  "triomi-haixingdmx": {
-   "ok": true,
-   "ms": 1260,
-   "hits": 24,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "HyperionHXH-triomi-anime-rules"
-  },
   "yhdmat": {
    "ok": true,
    "ms": 1366,
@@ -111,30 +63,6 @@
    "kw_ok": 2,
    "last_ok_ts": 1797604752,
    "source": "violetACER-kazumirules"
-  },
-  "blbl": {
-   "ok": true,
-   "ms": 1540,
-   "hits": 16,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
-  "风车动漫": {
-   "ok": true,
-   "ms": 1573,
-   "hits": 21,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "ChopDream-kazumi-rules"
-  },
-  "tvtfun": {
-   "ok": true,
-   "ms": 1594,
-   "hits": 3,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
   },
   "guangsu": {
    "ok": true,
@@ -144,34 +72,10 @@
    "last_ok_ts": 1797604752,
    "source": "JHeyzo-KazumiRules"
   },
-  "age": {
-   "ok": true,
-   "ms": 1612,
-   "hits": 24,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
   "fcdm": {
    "ok": true,
    "ms": 1706,
    "hits": 21,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
-  "1hani-me": {
-   "ok": true,
-   "ms": 1715,
-   "hits": 29,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "xmy707-kazumi-rules"
-  },
-  "baimao": {
-   "ok": true,
-   "ms": 1854,
-   "hits": 24,
    "kw_ok": 2,
    "last_ok_ts": 1797604752,
    "source": "official"
@@ -184,14 +88,6 @@
    "last_ok_ts": 1797604752,
    "source": "official"
   },
-  "girigirilove": {
-   "ok": true,
-   "ms": 2296,
-   "hits": 3,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
   "dmghg": {
    "ok": true,
    "ms": 2569,
@@ -200,58 +96,10 @@
    "last_ok_ts": 1797604752,
    "source": "official"
   },
-  "mxdm": {
-   "ok": true,
-   "ms": 3163,
-   "hits": 12,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
-  "囧次元": {
-   "ok": true,
-   "ms": 264,
-   "hits": 20,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
   "哔咪动漫": {
    "ok": true,
    "ms": 454,
    "hits": 6,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "次元城": {
-   "ok": true,
-   "ms": 483,
-   "hits": 7,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "月之祠": {
-   "ok": true,
-   "ms": 626,
-   "hits": 4,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "青空次元": {
-   "ok": true,
-   "ms": 710,
-   "hits": 19,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "橘子动漫": {
-   "ok": true,
-   "ms": 812,
-   "hits": 2,
    "kw_ok": 2,
    "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
@@ -280,14 +128,6 @@
    "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
   },
-  "sorani": {
-   "ok": true,
-   "ms": 1265,
-   "hits": 19,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
   "次元方舟": {
    "ok": true,
    "ms": 1324,
@@ -295,30 +135,6 @@
    "kw_ok": 2,
    "last_ok_ts": 1797604752,
    "source": "Kazumi-Plus-Rules"
-  },
-  "bilfun": {
-   "ok": true,
-   "ms": 1384,
-   "hits": 10,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "zakoway": {
-   "ok": true,
-   "ms": 1415,
-   "hits": 20,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
-  "ani-girigirilove-com": {
-   "ok": true,
-   "ms": 890,
-   "hits": 1,
-   "kw_ok": 1,
-   "last_ok_ts": 1797604752,
-   "source": "xmy707-kazumi-rules"
   },
   "animoe": {
    "ok": true,
@@ -328,22 +144,6 @@
    "last_ok_ts": 1797604752,
    "source": "violetACER-kazumirules"
   },
-  "aniwatch": {
-   "ok": true,
-   "ms": 1062,
-   "hits": 3,
-   "kw_ok": 1,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "animoe动漫": {
-   "ok": true,
-   "ms": 1162,
-   "hits": 2,
-   "kw_ok": 1,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
   "akianime": {
    "ok": false,
    "ms": 3418,
@@ -352,5 +152,31 @@
    "last_ok_ts": 1797604604,
    "source": "official"
   }
+ },
+ "playability_checked_at": "2026-12-18 23:44:19",
+ "playable_count": 22,
+ "removed_count": 21,
+ "removed_rules": {
+  "7sefun": "播放页解出的线路 lmm85.com 404，已失效",
+  "moonci": "播放页跳到 next.xifanacg.com，无头浏览器也取不到视频流",
+  "aafun": "同 moonci（重复指向同一站点），取不到视频流",
+  "yishijie": "播放器返回失效的 Tuzimi token，无视频流",
+  "triomi-haixingdmx": "详情页 class 改为 movurl-bgm，规则 chapterRoads 匹配不到",
+  "blbl": "视频线路 vip.dytt-tvs.com 无法访问（DNS 污染/超时）",
+  "风车动漫": "与 fcdm 完全重复（同站同源）",
+  "TvTFun": "播放线路指向 dyttm3u8（dytt-tvs.com 无法访问），无头浏览器取不到视频流",
+  "AGE": "agedm.io 无法访问（直连/代理均失败）",
+  "1hani-me": "规则抓的是成人站搜索结果且章节只取 canonical，无法正常选集",
+  "baimao": "详情页改版，chapterRoads 定位路径匹配不到",
+  "囧次元": "播放线路 vip.dytt-tvs.com 无法访问",
+  "次元城": "play-url 接口返回 401 unauthorized，已加鉴权",
+  "月之祠": "同 moonci，跳到 next.xifanacg.com 取不到视频流",
+  "青空次元": "页面 playUrl 全为 null，浏览器也取不到视频流",
+  "橘子动漫": "与 mgnacg 完全重复（同站同源）",
+  "sorani": "与青空次元同站，页面 playUrl 全为 null，取不到视频流",
+  "BILFUN": "视频 CDN vodcnd01.ajupf.com 域名解析失败",
+  "zakoway": "SPA 页面取不到视频流，搜索接口不稳定",
+  "ani-girigirilove-com": "与 giriGiriLove 完全重复（同站同源）",
+  "Animoe动漫": "与 animoe 完全重复（同站同源）"
  }
 }
