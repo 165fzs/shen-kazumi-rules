@@ -1,0 +1,348 @@
+{
+ "updated_at": "2026-12-18 22:36:44",
+ "keywords": [
+  "海贼王",
+  "药屋少女的呢喃"
+ ],
+ "candidate_count": 180,
+ "ok_count": 42,
+ "rule_count": 42,
+ "rules": {
+  "7sefun": {
+   "ok": true,
+   "ms": 328,
+   "hits": 16,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "gpjda": {
+   "ok": true,
+   "ms": 475,
+   "hits": 35,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "moonci": {
+   "ok": true,
+   "ms": 655,
+   "hits": 4,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "mgnacg": {
+   "ok": true,
+   "ms": 673,
+   "hits": 2,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "triomi-haixingdmx": {
+   "ok": true,
+   "ms": 813,
+   "hits": 24,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "HyperionHXH-triomi-anime-rules"
+  },
+  "aafun": {
+   "ok": true,
+   "ms": 830,
+   "hits": 2,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "dalvdm": {
+   "ok": true,
+   "ms": 979,
+   "hits": 20,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "dm84": {
+   "ok": true,
+   "ms": 1008,
+   "hits": 5,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "mdzy": {
+   "ok": true,
+   "ms": 1021,
+   "hits": 7,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "JHeyzo-KazumiRules"
+  },
+  "yishijie": {
+   "ok": true,
+   "ms": 1037,
+   "hits": 5,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "blbl": {
+   "ok": true,
+   "ms": 1052,
+   "hits": 16,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "cyfz": {
+   "ok": true,
+   "ms": 1185,
+   "hits": 15,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "guangsu": {
+   "ok": true,
+   "ms": 1245,
+   "hits": 12,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "JHeyzo-KazumiRules"
+  },
+  "age": {
+   "ok": true,
+   "ms": 1321,
+   "hits": 24,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "tvtfun": {
+   "ok": true,
+   "ms": 1365,
+   "hits": 3,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "yhdmat": {
+   "ok": true,
+   "ms": 1468,
+   "hits": 24,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "violetACER-kazumirules"
+  },
+  "ant": {
+   "ok": true,
+   "ms": 1478,
+   "hits": 10,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "风车动漫": {
+   "ok": true,
+   "ms": 1533,
+   "hits": 21,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "ChopDream-kazumi-rules"
+  },
+  "fcdm": {
+   "ok": true,
+   "ms": 1595,
+   "hits": 21,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "girigirilove": {
+   "ok": true,
+   "ms": 1666,
+   "hits": 3,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "baimao": {
+   "ok": true,
+   "ms": 1945,
+   "hits": 24,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "1hani-me": {
+   "ok": true,
+   "ms": 1985,
+   "hits": 29,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "xmy707-kazumi-rules"
+  },
+  "omofun": {
+   "ok": true,
+   "ms": 2435,
+   "hits": 24,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "mxdm": {
+   "ok": true,
+   "ms": 2642,
+   "hits": 12,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "dmghg": {
+   "ok": true,
+   "ms": 3755,
+   "hits": 192,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "次元城": {
+   "ok": true,
+   "ms": 541,
+   "hits": 7,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "月之祠": {
+   "ok": true,
+   "ms": 551,
+   "hits": 4,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "囧次元": {
+   "ok": true,
+   "ms": 564,
+   "hits": 20,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "sorani": {
+   "ok": true,
+   "ms": 678,
+   "hits": 19,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "哔咪动漫": {
+   "ok": true,
+   "ms": 708,
+   "hits": 6,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "青空次元": {
+   "ok": true,
+   "ms": 795,
+   "hits": 19,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "橘子动漫": {
+   "ok": true,
+   "ms": 837,
+   "hits": 2,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "大千视界": {
+   "ok": true,
+   "ms": 896,
+   "hits": 20,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "路漫漫": {
+   "ok": true,
+   "ms": 1024,
+   "hits": 20,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "量子资源": {
+   "ok": true,
+   "ms": 1209,
+   "hits": 20,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "zakoway": {
+   "ok": true,
+   "ms": 1300,
+   "hits": 20,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "次元方舟": {
+   "ok": true,
+   "ms": 1323,
+   "hits": 10,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "bilfun": {
+   "ok": true,
+   "ms": 1402,
+   "hits": 10,
+   "kw_ok": 2,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "animoe": {
+   "ok": true,
+   "ms": 1130,
+   "hits": 2,
+   "kw_ok": 1,
+   "last_ok_ts": 1797604604,
+   "source": "violetACER-kazumirules"
+  },
+  "akianime": {
+   "ok": true,
+   "ms": 3418,
+   "hits": 10,
+   "kw_ok": 1,
+   "last_ok_ts": 1797604604,
+   "source": "official"
+  },
+  "aniwatch": {
+   "ok": true,
+   "ms": 909,
+   "hits": 3,
+   "kw_ok": 1,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  },
+  "animoe动漫": {
+   "ok": true,
+   "ms": 1416,
+   "hits": 2,
+   "kw_ok": 1,
+   "last_ok_ts": 1797604604,
+   "source": "Kazumi-Plus-Rules"
+  }
+ }
+}

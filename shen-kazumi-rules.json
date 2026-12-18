@@ -1,0 +1,1572 @@
+[
+ {
+  "api": "4",
+  "type": "anime",
+  "name": "7sefun",
+  "version": "1.3",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "userAgent": "",
+  "baseURL": "https://www.7sefun.top/",
+  "searchURL": "https://www.7sefun.top/vodsearch/-------------.html?wd=@keyword",
+  "searchList": "//div[2]/div[2]/div[2]/div[2]/div",
+  "searchName": "//div[2]/text()",
+  "searchResult": "//a",
+  "chapterRoads": "//div[2]/div[2]/div[2]/div/div[2]/div[1]//div",
+  "chapterResult": "//a"
+ },
+ {
+  "deprecated": true,
+  "api": "5",
+  "type": "anime",
+  "name": "gpjda",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": true,
+  "useLegacyParser": false,
+  "userAgent": "",
+  "adBlocker": true,
+  "baseURL": "https://www.gpjda.com/",
+  "searchURL": "https://www.gpjda.com/search.php?searchword=@keyword",
+  "searchList": "//div[1]/div/div[2]/ul[1]/li",
+  "searchName": "//h4/a",
+  "searchResult": "//h4/a",
+  "chapterRoads": "//ul[@class='stui-content__playlist playlink clearfix']",
+  "chapterResult": "//li/a"
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "moonci",
+  "version": "1.1",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://www.moonci.com/",
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.moonci.com/index.php/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://www.moonci.com/anime/@source.html"
+  },
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "//div[contains(@class, 'hl-play-source')]//ul[contains(@class, 'hl-plays-list')]",
+  "chapterResult": ".//a[contains(@href, '/play/')]",
+  "referer": "",
+  "antiCrawlerConfig": {
+   "enabled": false,
+   "captchaType": 1,
+   "captchaImage": "",
+   "captchaInput": "",
+   "captchaButton": "",
+   "captchaDetectType": 1,
+   "captchaDetectValue": "",
+   "captchaScript": ""
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "mgnacg",
+  "version": "1.2",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://www.mgnacg.com/media/",
+  "searchURL": "",
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.mgnacg.com/index.php/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id"
+  },
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "//ul[@class='anthology-list-play size']",
+  "chapterResult": ".//li/a",
+  "referer": ""
+ },
+ {
+  "api": "4",
+  "type": "anime",
+  "name": "triomi-haixingdmx",
+  "version": "1.0",
+  "author": "Triomi",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "useLegacyParser": true,
+  "usePost": false,
+  "baseURL": "https://www.haixingdmx.com/",
+  "searchURL": "https://www.haixingdmx.com/s_all?ex=1&kw=@keyword",
+  "searchList": "//div[@class='lpic']/ul/li",
+  "searchName": "//h2/a",
+  "searchResult": "//h2/a",
+  "chapterRoads": "//div[@class='movurl']/ul",
+  "chapterResult": "//li/a"
+ },
+ {
+  "deprecated": true,
+  "api": "4",
+  "type": "anime",
+  "name": "aafun",
+  "version": "1.2",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "userAgent": "",
+  "baseURL": "https://www.moonci.com/",
+  "searchURL": "https://www.moonci.com/search/-------------.html?wd=@keyword&submit=",
+  "searchList": "//div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li",
+  "searchName": "//div/div/div[2]/div/a",
+  "searchResult": "//div/div/div[2]/div/a",
+  "chapterRoads": "//",
+  "chapterResult": "//div[2]/div[2]/div[1]/div[1]/div[2]/div[1]/div[1]/div[2]/div[2]/div[1]/div[1]/ul[1]/li/a"
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "dalvdm",
+  "version": "1.2",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "userAgent": "",
+  "baseURL": "https://www.sbdl.cc/",
+  "searchURL": "",
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.sbdl.cc/index.php/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://www.sbdl.cc/index.php/vod/detail/id/@source.html"
+  },
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "//div[starts-with(@id, 'playlist')][contains(@class, 'lists-box')]",
+  "chapterResult": ".//a[contains(@href, '/index.php/vod/play/')]",
+  "referer": ""
+ },
+ {
+  "api": "5",
+  "type": "anime",
+  "name": "DM84",
+  "version": "1.5",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "userAgent": "",
+  "adBlocker": true,
+  "baseURL": "https://dm84.top/",
+  "searchURL": "https://dm84.top/s----------.html?wd=@keyword",
+  "searchList": "//ul[@class='v_list']/li",
+  "searchName": "//a[@class='title']",
+  "searchResult": "//a[@class='title']",
+  "chapterRoads": "//div[@id='play_list']/ul",
+  "chapterResult": "//a[text()='1']/parent::li/a | //a[text()='1']/parent::li/following-sibling::li/a | //a[text()='1']/parent::li/preceding-sibling::li/a | //li/a"
+ },
+ {
+  "adBlocker": true,
+  "api": "9",
+  "baseURL": "https://www.mdzyapi.com/",
+  "chapterApiConfig": {
+   "episodeSeparator": "#",
+   "fieldSeparator": "$",
+   "format": "delimited",
+   "request": {
+    "method": "GET",
+    "query": {
+     "ac": "detail",
+     "ids": "@source"
+    },
+    "url": "https://www.mdzyapi.com/api.php/provide/vod/"
+   },
+   "roadEpisodesPath": "$.list[0].vod_play_url",
+   "roadNamesPath": "$.list[0].vod_play_from",
+   "roadSeparator": "$$$"
+  },
+  "chapterMode": "api",
+  "chapterResult": "",
+  "chapterRoads": "",
+  "muliSources": true,
+  "name": "mdzy",
+  "referer": "",
+  "searchApiConfig": {
+   "listPath": "$.list[*]",
+   "namePath": "$.vod_name",
+   "request": {
+    "method": "GET",
+    "query": {
+     "ac": "videolist",
+     "wd": "@keyword"
+    },
+    "url": "https://www.mdzyapi.com/api.php/provide/vod/"
+   },
+   "sourcePath": "$.vod_id",
+   "sourceTemplate": ""
+  },
+  "searchList": "",
+  "searchMode": "api",
+  "searchName": "",
+  "searchResult": "",
+  "searchURL": "",
+  "type": "anime",
+  "useLegacyParser": false,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useWebview": false,
+  "userAgent": "",
+  "version": "1.0"
+ },
+ {
+  "deprecated": true,
+  "api": "4",
+  "type": "anime",
+  "name": "yishijie",
+  "version": "1.1",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "userAgent": "",
+  "baseURL": "https://www.dmmiku.com/",
+  "searchURL": "https://www.dmmiku.com/index.php/vod/search.html?wd=@keyword&submit=",
+  "searchList": "//div[2]/div[2]/div[1]/ul//li",
+  "searchName": "//div[2]/h4/a",
+  "searchResult": "//div[2]/div/a",
+  "chapterRoads": "//div[@class='playlist_full']",
+  "chapterResult": "//li/a"
+ },
+ {
+  "api": "1",
+  "type": "anime",
+  "name": "blbl",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "userAgent": "",
+  "baseURL": "https://www.blbl.tv/",
+  "searchURL": "https://www.blbl.tv/index.php/vod/search.html?wd=@keyword",
+  "searchList": "//div[@class='module-card-item module-item']",
+  "searchName": "//div[@class='module-card-item-title']",
+  "searchResult": "//a[@class='module-card-item-poster']",
+  "chapterRoads": "//div[@class='module-play-list']",
+  "chapterResult": "//a[@class='module-play-list-link']",
+  "referer": ""
+ },
+ {
+  "api": "10",
+  "type": "anime",
+  "name": "cyfz",
+  "version": "1.1",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://www.cyfz.org",
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "",
+  "chapterResult": "",
+  "referer": "",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.cyfz.org/index.php/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword",
+     "limit": "30"
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id"
+  },
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.cyfz.org/api.php/app/video_detail",
+    "query": {
+     "id": "@source"
+    }
+   },
+   "format": "delimited",
+   "roadNamesPath": "$.data.vod_play_from",
+   "roadEpisodesPath": "$.data.vod_play_url",
+   "roadSeparator": "$$$",
+   "episodeSeparator": "#",
+   "fieldSeparator": "$",
+   "episodePage": {
+    "url": "https://www.cyfz.org/vodplay/@source-@episodeNumber-@roadNumber.html",
+    "query": {}
+   }
+  },
+  "antiCrawlerConfig": {
+   "enabled": false,
+   "captchaType": 1,
+   "captchaImage": "",
+   "captchaInput": "",
+   "captchaButton": "",
+   "captchaDetectType": 1,
+   "captchaDetectValue": "",
+   "captchaScript": ""
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "guangsu",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": false,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "userAgent": "",
+  "baseURL": "https://api.guangsuapi.com/",
+  "searchURL": "",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://api.guangsuapi.com/api.php/provide/vod/",
+    "query": {
+     "ac": "videolist",
+     "wd": "@keyword"
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.vod_name",
+   "sourcePath": "$.vod_id",
+   "sourceTemplate": ""
+  },
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://api.guangsuapi.com/api.php/provide/vod/",
+    "query": {
+     "ac": "detail",
+     "ids": "@source"
+    }
+   },
+   "format": "delimited",
+   "roadNamesPath": "$.list[0].vod_play_from",
+   "roadEpisodesPath": "$.list[0].vod_play_url",
+   "roadSeparator": "$$$",
+   "episodeSeparator": "#",
+   "fieldSeparator": "$"
+  },
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "",
+  "chapterResult": "",
+  "referer": ""
+ },
+ {
+  "api": "5",
+  "type": "anime",
+  "name": "AGE",
+  "version": "1.6",
+  "muliSources": true,
+  "adBlocker": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "userAgent": "",
+  "baseURL": "https://www.agedm.io/",
+  "searchURL": "https://www.agedm.io/search?query=@keyword",
+  "searchList": "//div[2]/div/section/div/div/div/div",
+  "searchName": "//div/div[2]/h5/a",
+  "searchResult": "//div/div[2]/h5/a",
+  "chapterRoads": "//div[2]/div/section/div/div[2]/div[2]/div[2]/div",
+  "chapterResult": "//ul/li/a"
+ },
+ {
+  "deprecated": true,
+  "api": "9",
+  "type": "anime",
+  "name": "TvTFun",
+  "version": "1.3",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "userAgent": "",
+  "baseURL": "https://www.tvtfun.net",
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "//ol[@class*='tvt-watch-episodes']",
+  "chapterResult": "//li/a",
+  "referer": "",
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.tvtfun.net/api/client/anime",
+    "query": {
+     "keyword": "@keyword",
+     "page": 1,
+     "pageSize": 24
+    }
+   },
+   "listPath": "$.data.items[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.slug",
+   "sourceTemplate": "https://www.tvtfun.net/watch/@source/1"
+  },
+  "antiCrawlerConfig": {
+   "enabled": false,
+   "captchaType": 1,
+   "captchaImage": "",
+   "captchaInput": "",
+   "captchaButton": "",
+   "captchaDetectType": 1,
+   "captchaDetectValue": "",
+   "captchaScript": ""
+  }
+ },
+ {
+  "api": "1",
+  "type": "anime",
+  "name": "yhdmat",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://yhdm.at/",
+  "searchURL": "https://yhdm.at/search?q=@keyword",
+  "searchList": "//div[@id='search_list']/ul/li",
+  "searchName": "//h6/a",
+  "searchResult": "//h6/a",
+  "chapterRoads": "//div[@class='ep-panel mb-3']",
+  "chapterResult": "//ul/li/a",
+  "referer": "",
+  "searchMode": "xpath",
+  "chapterMode": "xpath"
+ },
+ {
+  "deprecated": true,
+  "api": "1",
+  "type": "anime",
+  "name": "ant",
+  "version": "0.0.2",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "userAgent": "",
+  "baseURL": "https://www.mayi520.org/",
+  "searchURL": "https://www.mayi520.org/vodsearch/-------------.html?wd=@keyword",
+  "searchList": "//div[2]/div[1]/div[1]/div[1]/div[1]/div[2]/ul/li",
+  "searchName": "//div[2]/h3",
+  "searchResult": "//div[2]/h3/a",
+  "chapterRoads": "//div[3]/div/div[2]/div/div[2]/ul",
+  "chapterResult": "//li/a"
+ },
+ {
+  "api": "6",
+  "type": "anime",
+  "name": "风车动漫",
+  "version": "1.1",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "userAgent": "",
+  "baseURL": "https://fcdm.org.cn/",
+  "searchURL": "https://fcdm.org.cn/u/?wd=@keyword",
+  "searchList": "//article[@class='u-movie']",
+  "searchName": "//a/h2",
+  "searchResult": "//a",
+  "chapterRoads": "//article[@class='article-content']/div[@id='video_list_li']",
+  "chapterResult": "//a",
+  "referer": ""
+ },
+ {
+  "deprecated": true,
+  "api": "6",
+  "type": "anime",
+  "name": "fcdm",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": true,
+  "adBlocker": true,
+  "userAgent": "",
+  "baseURL": "https://fcdm.org.cn/",
+  "searchURL": "https://fcdm.org.cn/u/?wd=@keyword",
+  "searchList": "//article[@class='u-movie']",
+  "searchName": "//a/h2",
+  "searchResult": "//a",
+  "chapterRoads": "//article[@class='article-content']/div[@id='video_list_li']",
+  "chapterResult": "//a",
+  "referer": "",
+  "antiCrawlerConfig": {
+   "enabled": false
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "giriGiriLove",
+  "version": "2.7",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://ani.girigirilove.com",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://m3u8.girigirilove.com/api.php/Vod/get_list",
+    "query": {
+     "vod_name": "@keyword",
+     "offset": "0",
+     "limit": "24"
+    }
+   },
+   "listPath": "$.info.rows[*]",
+   "namePath": "$.vod_name",
+   "sourcePath": "$.vod_id",
+   "sourceTemplate": ""
+  },
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://m3u8.girigirilove.com/api.php/Vod/get_detail",
+    "query": {
+     "vod_id": "@source"
+    }
+   },
+   "format": "delimited",
+   "roadNamesPath": "$.info.vod_play_from",
+   "roadEpisodesPath": "$.info.vod_play_url",
+   "roadSeparator": "$$$",
+   "episodeSeparator": "#",
+   "fieldSeparator": "$",
+   "episodePage": {
+    "url": "https://pl.girigirilove.com/addons/aplyer/atom.php",
+    "query": {
+     "key": "0",
+     "url": "@episodeUrl"
+    }
+   }
+  },
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "",
+  "chapterResult": "",
+  "referer": ""
+ },
+ {
+  "deprecated": true,
+  "api": "5",
+  "type": "anime",
+  "name": "baimao",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "userAgent": "",
+  "adBlocker": true,
+  "baseURL": "https://www.baimaodm.com/",
+  "searchURL": "https://www.baimaodm.com/s_all?ex=1&kw=@keyword",
+  "searchList": "//div[4]/div[2]/div[1]/ul/li",
+  "searchName": "//h2/a",
+  "searchResult": "//h2/a",
+  "chapterRoads": "//div[2]/div[2]/div[8]/div/div/ul",
+  "chapterResult": "//li/a"
+ },
+ {
+  "api": "8",
+  "type": "anime",
+  "name": "1hani-me",
+  "version": "1.0.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+  "baseURL": "https://1hani.me/",
+  "searchURL": "https://1hani.me/search?query=@keyword",
+  "searchList": "//div[@class='horizontal-card']",
+  "searchName": "//div[@class='title']",
+  "searchResult": "//a[@href^='https://1hani.me/watch']",
+  "chapterRoads": "//head",
+  "chapterResult": "//link[@rel='canonical']",
+  "referer": "https://1hani.me/",
+  "searchMode": "xpath",
+  "chapterMode": "xpath",
+  "antiCrawlerConfig": {
+   "enabled": false,
+   "captchaType": 1,
+   "captchaImage": "",
+   "captchaInput": "",
+   "captchaButton": "",
+   "captchaDetectType": 1,
+   "captchaDetectValue": "",
+   "captchaScript": ""
+  }
+ },
+ {
+  "deprecated": true,
+  "api": "5",
+  "type": "anime",
+  "name": "omofun",
+  "version": "1.0.1",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "adBlocker": true,
+  "userAgent": "",
+  "referer": "https://omofun.in/",
+  "baseURL": "https://omofun.in/",
+  "searchURL": "https://omofun.in/vod/search.html?wd=@keyword",
+  "searchList": "//div[contains(@class,'module-card-item module-item')]",
+  "searchName": ".//div[contains(@class,'module-card-item-title')]/a",
+  "searchResult": ".//div[contains(@class,'module-card-item-title')]/a",
+  "chapterRoads": "//div[contains(@class,'module-play-list-content')]",
+  "chapterResult": ".//a[contains(@class,'module-play-list-link')]"
+ },
+ {
+  "deprecated": true,
+  "api": "5",
+  "type": "anime",
+  "name": "MXdm",
+  "version": "2.4",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "userAgent": "",
+  "baseURL": "https://www.dcc3.com",
+  "searchURL": "https://www.dcc3.com/search/?wd=@keyword",
+  "searchList": "//div[contains(@class, 'search')]/ul/li",
+  "searchName": "//h3/a",
+  "searchResult": "//h3/a",
+  "chapterRoads": "//div[@class='playlist']/div[@class='row']/ul",
+  "chapterResult": "//li/a"
+ },
+ {
+  "deprecated": true,
+  "api": "7",
+  "type": "anime",
+  "name": "dmghg",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": true,
+  "adBlocker": true,
+  "userAgent": "",
+  "baseURL": "https://www.dmghg1.com/",
+  "searchURL": "https://www.dmghg1.com/index.php/vod/search.html?wd=@keyword",
+  "searchList": "//div[@class='module-items module-card-items']//div",
+  "searchName": "//a/strong",
+  "searchResult": "//div[@class='module-card-item-footer']/a[2]",
+  "chapterRoads": "//div[@class='module-play-list-content  module-play-list-larger ']",
+  "chapterResult": "//a",
+  "referer": "",
+  "antiCrawlerConfig": {
+   "enabled": false,
+   "captchaType": 1,
+   "captchaImage": "",
+   "captchaInput": "",
+   "captchaButton": "",
+   "captchaDetectType": 1,
+   "captchaDetectValue": "",
+   "captchaScript": ""
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "次元城",
+  "author": "小鲸鱼",
+  "version": "2.6",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://www.cycani.org",
+  "userAgent": "",
+  "referer": "https://www.cycani.org/",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.cycani.org/api/videos/search",
+    "headers": {
+     "X-App-Name": "cyc_web",
+     "X-App-Version": "cycweb",
+     "X-Time-Zone": "Asia/Shanghai",
+     "Accept": "application/json, text/plain, */*"
+    },
+    "query": {
+     "q": "@keyword",
+     "page": "1",
+     "page_size": "20"
+    },
+    "bodyType": "none"
+   },
+   "listPath": "$.data.list[*]",
+   "namePath": "$.title",
+   "sourcePath": "$.video_id",
+   "sourceTemplate": ""
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.cycani.org/api/videos/@source/sections",
+    "headers": {
+     "X-App-Name": "cyc_web",
+     "X-App-Version": "cycweb",
+     "X-Time-Zone": "Asia/Shanghai",
+     "Accept": "application/json, text/plain, */*"
+    },
+    "query": {
+     "player_code": "cychub",
+     "page": "1",
+     "page_size": "100"
+    },
+    "bodyType": "none"
+   },
+   "format": "nested",
+   "roadsPath": "",
+   "roadNamePath": "",
+   "episodesPath": "$.data.list[*]",
+   "episodeNamePath": "$.title",
+   "episodeUrlPath": "$.id",
+   "episodePage": {
+    "url": "https://www.cycani.org/api/v2/sections/@episodeUrl/play-url",
+    "query": {}
+   },
+   "variables": {},
+   "play": {
+    "request": {
+     "method": "GET",
+     "url": "",
+     "headers": {
+      "X-App-Name": "cyc_web",
+      "X-App-Version": "cycweb",
+      "X-Time-Zone": "Asia/Shanghai",
+      "Accept": "application/json, text/plain, */*"
+     },
+     "query": {},
+     "bodyType": "none"
+    },
+    "urlPath": "$.data.url"
+   }
+  },
+  "auth": {
+   "enabled": true,
+   "login": {
+    "method": "POST",
+    "url": "https://www.cycani.org/api/auth/login",
+    "headers": {
+     "X-App-Name": "cyc_web",
+     "X-App-Version": "cycweb",
+     "X-Time-Zone": "Asia/Shanghai",
+     "Accept": "application/json, text/plain, */*"
+    },
+    "query": {},
+    "bodyType": "json",
+    "body": {
+     "username": "@username",
+     "password": "@password"
+    }
+   },
+   "tokenPath": "$.data.token",
+   "headerName": "Authorization",
+   "tokenPrefix": ""
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "月之祠",
+  "author": "小鲸鱼",
+  "version": "1.4",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://www.moonci.com",
+  "userAgent": "",
+  "referer": "",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.moonci.com/index.php/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://www.moonci.com/anime/@source.html"
+  },
+  "chapterMode": "xpath",
+  "chapterRoads": "//ul[@class*='hl-plays-list']",
+  "chapterRoadName": "//a[@class*='hl-tabs-btn']",
+  "chapterResult": "//a[@href*='/play/']"
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "囧次元",
+  "author": "小鲸鱼",
+  "version": "1.0",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": true,
+  "baseURL": "https://www.jcydm1.com",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.jcydm1.com/index.php/ajax/suggest",
+    "headers": {},
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    },
+    "bodyType": "none"
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://www.jcydm1.com/index.php/vod/detail/id/@source.html"
+  },
+  "chapterMode": "xpath",
+  "chapterRoads": "//div[@class~='module-play-list']",
+  "chapterRoadName": "//div[@class~='tab-item']/span",
+  "chapterResult": "//a"
+ },
+ {
+  "deprecated": true,
+  "api": "8",
+  "type": "anime",
+  "name": "sorani",
+  "version": "1.0",
+  "muliSources": false,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "userAgent": "",
+  "baseURL": "https://www.sorani.net/",
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "",
+  "chapterResult": "",
+  "referer": "https://www.sorani.net/",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://api.sorani.cc/sorani-cms/api/video",
+    "query": {
+     "page": 1,
+     "size": 50,
+     "keyword": "@keyword",
+     "enabled": true,
+     "sortMode": "latest",
+     "sortDesc": false
+    }
+   },
+   "listPath": "$.data.records[*]",
+   "namePath": "$.title",
+   "sourcePath": "$.id"
+  },
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://api.sorani.cc/sorani-cms/api/video/@source"
+   },
+   "format": "nested",
+   "roadsPath": "$.data",
+   "roadNamePath": "",
+   "episodesPath": "$.episodes[*]",
+   "episodeNamePath": "$.episodeLabel",
+   "episodeUrlPath": "$.episodeOrder",
+   "episodePage": {
+    "url": "https://www.sorani.net/anime/mal/@source/episode/@episodeUrl",
+    "query": {}
+   }
+  },
+  "antiCrawlerConfig": {
+   "enabled": false,
+   "captchaType": 1,
+   "captchaImage": "",
+   "captchaInput": "",
+   "captchaButton": "",
+   "captchaDetectType": 1,
+   "captchaDetectValue": "",
+   "captchaScript": ""
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "哔咪动漫",
+  "author": "小鲸鱼",
+  "version": "1.0",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://www.bimiacg14.net",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.bimiacg14.net/index.php/ajax/suggest",
+    "headers": {},
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    },
+    "bodyType": "none"
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://www.bimiacg14.net/bangumi/bi/@source/"
+  },
+  "chapterMode": "xpath",
+  "chapterRoads": "//*[@role='tabpanel']",
+  "chapterRoadName": "//*[@role='tab']",
+  "chapterResult": "//a"
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "青空次元",
+  "author": "小鲸鱼",
+  "version": "1.3",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "directConnection": false,
+  "baseURL": "https://www.sorani.net",
+  "userAgent": "",
+  "referer": "https://www.sorani.net/",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://api.sorani.cc/sorani-cms/api/video",
+    "query": {
+     "page": 1,
+     "size": 50,
+     "keyword": "@keyword",
+     "enabled": true,
+     "sortMode": "latest",
+     "sortDesc": false
+    }
+   },
+   "listPath": "$.data.records[*]",
+   "namePath": "$.title",
+   "sourcePath": "$.id"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://api.sorani.cc/sorani-cms/api/video/@source"
+   },
+   "format": "nested",
+   "roadsPath": "$.data",
+   "roadNamePath": "",
+   "episodesPath": "$.episodes[*]",
+   "episodeNamePath": "$.episodeLabel",
+   "episodeUrlPath": "$.episodeOrder",
+   "episodePage": {
+    "url": "https://www.sorani.net/anime/mal/@source/episode/@episodeUrl",
+    "query": {}
+   }
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "橘子动漫",
+  "author": "小鲸鱼",
+  "version": "1.4",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://www.mgnacg.com",
+  "userAgent": "",
+  "referer": "",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.mgnacg.com/index.php/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://www.mgnacg.com/media/@source/"
+  },
+  "chapterMode": "xpath",
+  "chapterRoads": "//ul[@class*='anthology-list-play']",
+  "chapterRoadName": "//a[@class*='swiper-slide']",
+  "chapterResult": "//li/a"
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "大千视界",
+  "author": "小鲸鱼",
+  "version": "1.4",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "directConnection": true,
+  "baseURL": "https://www.sbdl.cc",
+  "userAgent": "",
+  "referer": "",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.sbdl.cc/index.php/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://www.sbdl.cc/index.php/vod/detail/id/@source.html"
+  },
+  "chapterMode": "xpath",
+  "chapterRoads": "//div[@class*='lists-box']",
+  "chapterRoadName": "//li[@class*='player_name']/a",
+  "chapterResult": "//a[@href*='/index.php/vod/play/']"
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "路漫漫",
+  "author": "小鲸鱼",
+  "version": "2.7",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://www.lmm21.com",
+  "userAgent": "",
+  "referer": "",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.lmm21.com/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    },
+    "bodyType": "none"
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://www.lmm21.com/index.php/vod/detail/id/@source.html"
+  },
+  "chapterMode": "xpath",
+  "chapterRoads": "//div[@class*='module-player-list']",
+  "chapterRoadName": "//div[@class*='module-tab-item']/span",
+  "chapterResult": "//a"
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "量子资源",
+  "author": "小鲸鱼",
+  "version": "1.0",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://lzizy.net",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://lzzyapi.com/api.php/provide/vod/",
+    "headers": {},
+    "query": {
+     "ac": "list",
+     "wd": "@keyword"
+    },
+    "bodyType": "none"
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.vod_name",
+   "sourcePath": "$.vod_id"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://lzzyapi.com/api.php/provide/vod/",
+    "headers": {},
+    "query": {
+     "ac": "detail",
+     "ids": "@source",
+     "from": "lzm3u8"
+    },
+    "bodyType": "none"
+   },
+   "format": "delimited",
+   "roadNamesPath": "$.list[0].vod_play_from",
+   "roadEpisodesPath": "$.list[0].vod_play_url",
+   "roadSeparator": "$$$",
+   "episodeSeparator": "#",
+   "fieldSeparator": "$"
+  }
+ },
+ {
+  "api": "10",
+  "type": "anime",
+  "name": "zakoway",
+  "version": "1.2",
+  "muliSources": false,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://zakoway.com",
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "",
+  "chapterResult": "",
+  "searchMode": "api",
+  "chapterMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "POST",
+    "url": "https://api.bgmapi.com/v0/search/subjects",
+    "headers": {
+     "Accept": "application/json",
+     "Content-Type": "application/json"
+    },
+    "query": {
+     "limit": 30
+    },
+    "bodyType": "json",
+    "body": {
+     "keyword": "@keyword",
+     "sort": "match",
+     "filter": {
+      "type": [
+       2
+      ]
+     }
+    }
+   },
+   "listPath": "$.data[*]",
+   "namePath": "$.name_cn",
+   "sourcePath": "$.id",
+   "sourceTemplate": ""
+  },
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://api.bgmapi.com/v0/episodes",
+    "headers": {
+     "Accept": "application/json"
+    },
+    "query": {
+     "subject_id": "@source",
+     "type": 0,
+     "limit": 1000
+    }
+   },
+   "format": "nested",
+   "roadsPath": "",
+   "roadNamePath": "",
+   "episodesPath": "$.data[*]",
+   "episodeNamePath": "$.sort",
+   "episodeUrlPath": "$.sort",
+   "episodePage": {
+    "url": "https://zakoway.com/subject/@source",
+    "query": {
+     "ep": "@episodeUrl"
+    }
+   }
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "次元方舟",
+  "author": "小鲸鱼",
+  "version": "1.2",
+  "muliSources": false,
+  "useWebview": true,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": true,
+  "directConnection": false,
+  "baseURL": "https://www.qkacg.top",
+  "userAgent": "",
+  "referer": "",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.qkacg.top/index.php/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword",
+     "limit": 10
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.qkacg.top/api.php/app/video_detail",
+    "query": {
+     "id": "@source"
+    },
+    "bodyType": "none"
+   },
+   "format": "delimited",
+   "roadNamesPath": "$.data.vod_play_from",
+   "roadEpisodesPath": "$.data.vod_play_url",
+   "roadSeparator": "$$$",
+   "episodeSeparator": "#",
+   "fieldSeparator": "$"
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "BILFUN",
+  "author": "小鲸鱼",
+  "version": "1.0",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://bilfun.cc",
+  "searchMode": "xpath",
+  "searchURL": "https://bilfun.cc/search.php?searchword=@keyword",
+  "searchList": "//ul[@id='searchList']/li",
+  "searchName": "//h4/a",
+  "searchResult": "//h4/a",
+  "chapterMode": "xpath",
+  "chapterRoads": "//div[starts-with(@id,'playlist')]",
+  "chapterRoadName": "//a[starts-with(@href,'#playlist')]",
+  "chapterResult": "//a"
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "animoe",
+  "version": "1.0",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "userAgent": "",
+  "baseURL": "https://animoe.org/",
+  "searchURL": "",
+  "searchList": "",
+  "searchName": "",
+  "searchResult": "",
+  "chapterRoads": "//div[@class='module-list sort-list tab-list his-tab-list']",
+  "chapterResult": "//a[@class='module-play-list-link']",
+  "referer": "",
+  "searchMode": "api",
+  "chapterMode": "xpath",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://animoe.org/index.php/ajax/suggest",
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    }
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://animoe.org/info/@source.html"
+  },
+  "antiCrawlerConfig": {
+   "enabled": false
+  }
+ },
+ {
+  "deprecated": true,
+  "api": "4",
+  "type": "anime",
+  "name": "akianime",
+  "version": "1.4",
+  "muliSources": true,
+  "useWebview": true,
+  "useNativePlayer": true,
+  "useLegacyParser": false,
+  "userAgent": "",
+  "baseURL": "https://www.akianime.cc/",
+  "searchURL": "https://www.akianime.cc/bgmsearch/-------------.html?wd=@keyword",
+  "searchList": "//div[@class='vod-detail style-detail cor4 search-list']",
+  "searchName": "//div/div[2]/a/h3",
+  "searchResult": "//div/div[2]/div/div[1]/a",
+  "chapterRoads": "//ul[@class='anthology-list-play size']",
+  "chapterResult": "//li/a"
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "AniWatch",
+  "author": "小鲸鱼",
+  "version": "1.0",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://www.aniwatch.top",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+  "referer": "https://www.aniwatch.top/",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.aniwatch.top/api/animes",
+    "headers": {
+     "Cookie": "b=b1"
+    },
+    "query": {
+     "q": "@keyword",
+     "page": 1,
+     "limit": 20
+    },
+    "bodyType": "none"
+   },
+   "listPath": "$.data.list[*]",
+   "namePath": "$.title",
+   "sourcePath": "$.id"
+  },
+  "chapterMode": "api",
+  "chapterApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://www.aniwatch.top/api/animes/@source/episodes",
+    "headers": {
+     "Cookie": "b=b1"
+    },
+    "query": {},
+    "bodyType": "none"
+   },
+   "format": "nested",
+   "roadsPath": "",
+   "roadNamePath": "",
+   "episodesPath": "$.data[*]",
+   "episodeNamePath": "$.title",
+   "episodeUrlPath": "$.id",
+   "episodePage": {
+    "url": "https://www.aniwatch.top/api/episodes/@episodeUrl",
+    "query": {}
+   },
+   "play": {
+    "request": {
+     "method": "GET",
+     "url": "",
+     "headers": {
+      "Cookie": "b=b1",
+      "Referer": "https://www.aniwatch.top/"
+     },
+     "query": {},
+     "bodyType": "none"
+    },
+    "urlPath": "$.data.video_url"
+   }
+  }
+ },
+ {
+  "api": "9",
+  "type": "anime",
+  "name": "Animoe动漫",
+  "author": "小鲸鱼",
+  "version": "1.0",
+  "muliSources": false,
+  "useWebview": false,
+  "useNativePlayer": false,
+  "usePost": false,
+  "useLegacyParser": false,
+  "adBlocker": false,
+  "directConnection": false,
+  "baseURL": "https://animoe.org",
+  "searchMode": "api",
+  "searchApiConfig": {
+   "request": {
+    "method": "GET",
+    "url": "https://animoe.org/index.php/ajax/suggest",
+    "headers": {},
+    "query": {
+     "mid": "1",
+     "wd": "@keyword"
+    },
+    "bodyType": "none"
+   },
+   "listPath": "$.list[*]",
+   "namePath": "$.name",
+   "sourcePath": "$.id",
+   "sourceTemplate": "https://animoe.org/info/@source.html"
+  },
+  "chapterMode": "xpath",
+  "chapterRoads": "//*[@class~='tab-list']",
+  "chapterRoadName": "//*[@id='y-playList']//span",
+  "chapterResult": "//a"
+ }
+]

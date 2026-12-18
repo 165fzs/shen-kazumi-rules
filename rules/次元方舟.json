@@ -1,0 +1,49 @@
+{
+ "api": "9",
+ "type": "anime",
+ "name": "次元方舟",
+ "author": "小鲸鱼",
+ "version": "1.2",
+ "muliSources": false,
+ "useWebview": true,
+ "useNativePlayer": false,
+ "usePost": false,
+ "useLegacyParser": false,
+ "adBlocker": true,
+ "directConnection": false,
+ "baseURL": "https://www.qkacg.top",
+ "userAgent": "",
+ "referer": "",
+ "searchMode": "api",
+ "searchApiConfig": {
+  "request": {
+   "method": "GET",
+   "url": "https://www.qkacg.top/index.php/ajax/suggest",
+   "query": {
+    "mid": "1",
+    "wd": "@keyword",
+    "limit": 10
+   }
+  },
+  "listPath": "$.list[*]",
+  "namePath": "$.name",
+  "sourcePath": "$.id"
+ },
+ "chapterMode": "api",
+ "chapterApiConfig": {
+  "request": {
+   "method": "GET",
+   "url": "https://www.qkacg.top/api.php/app/video_detail",
+   "query": {
+    "id": "@source"
+   },
+   "bodyType": "none"
+  },
+  "format": "delimited",
+  "roadNamesPath": "$.data.vod_play_from",
+  "roadEpisodesPath": "$.data.vod_play_url",
+  "roadSeparator": "$$$",
+  "episodeSeparator": "#",
+  "fieldSeparator": "$"
+ }
+}
