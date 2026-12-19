@@ -1,182 +1,377 @@
 {
- "updated_at": "2026-12-18 23:44:19",
+ "updated_at": "2026-12-20 06:45:39",
  "keywords": [
+  "药屋少女的呢喃",
   "海贼王",
-  "药屋少女的呢喃"
+  "间谍过家家"
  ],
- "candidate_count": 180,
- "ok_count": 17,
- "rule_count": 22,
+ "candidate_count": 217,
+ "ok_count": 33,
+ "rule_count": 33,
+ "verified_by": "browser",
  "rules": {
-  "mgnacg": {
+  "cyfz": {
    "ok": true,
-   "ms": 735,
-   "hits": 2,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
-  "gpjda": {
-   "ok": true,
-   "ms": 741,
-   "hits": 35,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
-  },
-  "omofun": {
-   "ok": true,
-   "ms": 950,
-   "hits": 24,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
+   "play_ok": true,
+   "ms": 898,
+   "hits": 15,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://txmov2.a.yximgs.com/bs2/adVideoLp/YWQtYWRWaWRlb0xwOmFkX2FsbGlhbmNlX3NzcDo1NjUxMTIxNTQ3Ok1FUkNIQU5UOltCQDI1ODIxY2RhOjIzOTQwNDYwNTM0NTQ3.mp4"
   },
   "dalvdm": {
    "ok": true,
-   "ms": 967,
+   "play_ok": true,
+   "ms": 907,
    "hits": 20,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://v16.akamaized.net/1fce30af7547baf89de6434558fb039e/6b270e8a/video/tos/alisg/tos-alisg-v-90231e-sg/o88VkFtLm6MfffYQHpXfjQSfMEkQRAKT03kALi/"
   },
-  "mdzy": {
+  "dm84": {
    "ok": true,
-   "ms": 1051,
-   "hits": 7,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "JHeyzo-KazumiRules"
+   "play_ok": true,
+   "ms": 504,
+   "hits": 5,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://groupvideo.photo.qq.com/10002-1071_0bc3lmadaaaav4amcezfqvvs6wyegbnqamca.f0.mp4?dis_k=8c3ec441a7fdb19d7f08708ce28e315a&dis_t=1797717957"
   },
-  "cyfz": {
+  "fantuan": {
    "ok": true,
-   "ms": 1135,
-   "hits": 15,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
+   "play_ok": true,
+   "ms": 730,
+   "hits": 18,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://svip11.czzyplay.com/play/618/e1/v-cz-tqav40_2ZDMjuVTus7ZtoeQ65_rOQ96.m3u8"
   },
-  "yhdmat": {
+  "girigirilove": {
    "ok": true,
-   "ms": 1366,
-   "hits": 24,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "violetACER-kazumirules"
+   "play_ok": true,
+   "ms": 750,
+   "hits": 5,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://akua.girigirilove.com/zijian/oldanime/2026/10/cht/KusuriyanoHitorigotoS3CHT/49/playlist.m3u8"
+  },
+  "lzizy": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 1400,
+   "hits": 20,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://v.lzcdn31.com/20261002/12233_78f4a82f/index.m3u8?sign=0476746a4c7b312c3ccec29455c1e472"
+  },
+  "mgnacg": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 307,
+   "hits": 4,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://tjdownload.pan.wo.cn/openapi/download?fid=35udS_wE6aliwIqLKRkGZmKTyu7KYQracCVzXaEaO3BM2XlvHe9bj0ssJWYpSsn%2Bc0NsgnETvFK4zO7OuiSPGdXUbq1g=="
   },
   "guangsu": {
    "ok": true,
-   "ms": 1609,
+   "play_ok": true,
+   "ms": 899,
    "hits": 12,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "JHeyzo-KazumiRules"
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "JHeyzo-KazumiRules",
+   "verified": "browser",
+   "media": "https://v.gsuus.com/play/eZ6WQ16e/index.m3u8"
   },
-  "fcdm": {
+  "mdzy": {
    "ok": true,
-   "ms": 1706,
-   "hits": 21,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
+   "play_ok": true,
+   "ms": 944,
+   "hits": 7,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "JHeyzo-KazumiRules",
+   "verified": "browser",
+   "media": ""
   },
-  "ant": {
+  "ziyuan360": {
    "ok": true,
-   "ms": 2136,
-   "hits": 10,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
+   "play_ok": true,
+   "ms": 783,
+   "hits": 8,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "qianxi-extra-rules",
+   "verified": "browser",
+   "media": ""
   },
-  "dmghg": {
+  "yhdmat": {
    "ok": true,
-   "ms": 2569,
-   "hits": 192,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "official"
+   "play_ok": true,
+   "ms": 812,
+   "hits": 24,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "violetACER-kazumirules",
+   "verified": "browser",
+   "media": "https://v.gsuus.com/play/Le3nmmnd/index.m3u8"
   },
-  "哔咪动漫": {
+  "zakoway": {
    "ok": true,
-   "ms": 454,
-   "hits": 6,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "大千视界": {
-   "ok": true,
-   "ms": 964,
+   "play_ok": true,
+   "ms": 920,
    "hits": 20,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "路漫漫": {
-   "ok": true,
-   "ms": 1032,
-   "hits": 20,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "量子资源": {
-   "ok": true,
-   "ms": 1118,
-   "hits": 20,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
-  },
-  "次元方舟": {
-   "ok": true,
-   "ms": 1324,
-   "hits": 10,
-   "kw_ok": 2,
-   "last_ok_ts": 1797604752,
-   "source": "Kazumi-Plus-Rules"
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://2clmg.cycstream.com/6I2v5bGL5bCR5aWz55qE5ZGi5ZaDLlMwMUUwMS5tcDQ=.mp3?expires=1797737533&md5=DTaVNQICJSUoVDvDUWyGXQ"
   },
   "animoe": {
    "ok": true,
-   "ms": 1231,
-   "hits": 2,
-   "kw_ok": 1,
-   "last_ok_ts": 1797604752,
-   "source": "violetACER-kazumirules"
+   "play_ok": true,
+   "ms": 1145,
+   "hits": 3,
+   "kw_ok": 2,
+   "last_ok_ts": 1797720339,
+   "source": "Kazumi-Plus-Rules",
+   "verified": "browser",
+   "media": "https://animoe.org/m3u8/video/7d330f86d47235d3a01646136959af09.m3u8"
   },
-  "akianime": {
-   "ok": false,
-   "ms": 3418,
+  "bilfun": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 1071,
    "hits": 10,
-   "kw_ok": 0,
-   "last_ok_ts": 1797604604,
-   "source": "official"
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "Kazumi-Plus-Rules",
+   "verified": "browser",
+   "media": "https://svip.yzzy33-play.vip/20261003/20602_286b0b3e/index.m3u8"
+  },
+  "哔咪动漫": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 203,
+   "hits": 6,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "Kazumi-Plus-Rules",
+   "verified": "browser",
+   "media": "https://m3u8.cyzapp.cc/kuais/v_31773ca5913b4b1b87c1df55383b126e/index.m3u8?appid=vf288518305944174775&exptime=1797723770&fid=31773ca5913b4b1b87c1df55383b126e&si"
+  },
+  "影视森林": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 3409,
+   "hits": 20,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "Kazumi-Plus-Rules",
+   "verified": "browser",
+   "media": "https://v.gsuus.com/play/rb2LK3Ke/index.m3u8"
+  },
+  "樱花动漫": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 622,
+   "hits": 20,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "Kazumi-Plus-Rules",
+   "verified": "browser",
+   "media": "https://vip.ffzy-plays.com/20261003/58986_3dc8105a/index.m3u8"
+  },
+  "樱花动漫-xyz": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 679,
+   "hits": 20,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "Kazumi-Plus-Rules",
+   "verified": "browser",
+   "media": "https://v.lzcdn31.com/20261002/12233_78f4a82f/index.m3u8"
+  },
+  "海星动漫": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 725,
+   "hits": 24,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "Kazumi-Plus-Rules",
+   "verified": "browser",
+   "media": "https://vip.lz-cdn12.com/20220607/169_9bc5f8f4/index.m3u8"
+  },
+  "路漫漫": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 680,
+   "hits": 20,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "Kazumi-Plus-Rules",
+   "verified": "browser",
+   "media": "https://groupvideo.photo.qq.com/1071_0bc3imbecaacm4aalb6bxvvc2qyeifbqeqka.f0.mp4?dis_k=b6e9fc7e848573ec02208c4133403534&dis_t=1797720088"
+  },
+  "风车动漫": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 1460,
+   "hits": 18,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "Kazumi-Plus-Rules",
+   "verified": "browser",
+   "media": "https://play.modujx17.com/20261003/fJOgQa8v/index.m3u8"
+  },
+  "triomi-acfuns": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 1036,
+   "hits": 20,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "HyperionHXH-triomi-anime-rules",
+   "verified": "browser",
+   "media": "https://v3.rstu6.com/202310/22/ZBkbw9e3MH2/video/index.m3u8"
+  },
+  "triomi-hmgdm": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 391,
+   "hits": 24,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "HyperionHXH-triomi-anime-rules",
+   "verified": "browser",
+   "media": "https://hd.kuktxu.com/play/b82BEPle/index.m3u8"
+  },
+  "triomi-jiujiu": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 230,
+   "hits": 4,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "HyperionHXH-triomi-anime-rules",
+   "verified": "browser",
+   "media": "https://hcyykj-eos-hhht5-01.eos.huhehaote-8.cmecloud.cn/2462eeec029d45a2b0a7df3be8c28225086?response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%"
+  },
+  "triomi-ssrfun": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 809,
+   "hits": 16,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "HyperionHXH-triomi-anime-rules",
+   "verified": "browser",
+   "media": "https://v.lzcdn31.com/20261002/12233_78f4a82f/index.m3u8"
+  },
+  "triomi-windmill": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 1239,
+   "hits": 16,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "HyperionHXH-triomi-anime-rules",
+   "verified": "browser",
+   "media": "https://v.fengbao14.com/video/yaowushaonvdeninan/b75f0f71eec3/index.m3u8"
+  },
+  "triomi-xdm": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 1316,
+   "hits": 25,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "HyperionHXH-triomi-anime-rules",
+   "verified": "browser",
+   "media": "https://vod.360zyx.vip/20250510/ErBC81z3/index.m3u8"
+  },
+  "ant": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 1245,
+   "hits": 10,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://v16.muscdn.com/1fce30af7547baf89de6434558fb039e/6b270e8a/video/tos/alisg/tos-alisg-v-90231e-sg/o88VkFtLm6MfffYQHpXfjQSfMEkQRAKT03kALi/"
+  },
+  "baimao": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 1460,
+   "hits": 24,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://vip.lz-cdn12.com/20220607/169_9bc5f8f4/index.m3u8"
+  },
+  "dmghg": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 2637,
+   "hits": 192,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://svip.yyzy-play.vip/20250110/20905_cfa9395a/index.m3u8"
+  },
+  "gpjda": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 368,
+   "hits": 35,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://svip.yzzy33-play.vip/20261003/20602_286b0b3e/index.m3u8"
+  },
+  "mxdm": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 1209,
+   "hits": 12,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://svip.yzzy33-play.vip/20261003/20602_286b0b3e/index.m3u8"
+  },
+  "omofun": {
+   "ok": true,
+   "play_ok": true,
+   "ms": 946,
+   "hits": 24,
+   "kw_ok": 3,
+   "last_ok_ts": 1797720339,
+   "source": "official",
+   "verified": "browser",
+   "media": "https://bfikuncdn.com/20231022/Ox1VS100/index.m3u8"
   }
- },
- "playability_checked_at": "2026-12-18 23:44:19",
- "playable_count": 22,
- "removed_count": 21,
- "removed_rules": {
-  "7sefun": "播放页解出的线路 lmm85.com 404，已失效",
-  "moonci": "播放页跳到 next.xifanacg.com，无头浏览器也取不到视频流",
-  "aafun": "同 moonci（重复指向同一站点），取不到视频流",
-  "yishijie": "播放器返回失效的 Tuzimi token，无视频流",
-  "triomi-haixingdmx": "详情页 class 改为 movurl-bgm，规则 chapterRoads 匹配不到",
-  "blbl": "视频线路 vip.dytt-tvs.com 无法访问（DNS 污染/超时）",
-  "风车动漫": "与 fcdm 完全重复（同站同源）",
-  "TvTFun": "播放线路指向 dyttm3u8（dytt-tvs.com 无法访问），无头浏览器取不到视频流",
-  "AGE": "agedm.io 无法访问（直连/代理均失败）",
-  "1hani-me": "规则抓的是成人站搜索结果且章节只取 canonical，无法正常选集",
-  "baimao": "详情页改版，chapterRoads 定位路径匹配不到",
-  "囧次元": "播放线路 vip.dytt-tvs.com 无法访问",
-  "次元城": "play-url 接口返回 401 unauthorized，已加鉴权",
-  "月之祠": "同 moonci，跳到 next.xifanacg.com 取不到视频流",
-  "青空次元": "页面 playUrl 全为 null，浏览器也取不到视频流",
-  "橘子动漫": "与 mgnacg 完全重复（同站同源）",
-  "sorani": "与青空次元同站，页面 playUrl 全为 null，取不到视频流",
-  "BILFUN": "视频 CDN vodcnd01.ajupf.com 域名解析失败",
-  "zakoway": "SPA 页面取不到视频流，搜索接口不稳定",
-  "ani-girigirilove-com": "与 giriGiriLove 完全重复（同站同源）",
-  "Animoe动漫": "与 animoe 完全重复（同站同源）"
  }
 }

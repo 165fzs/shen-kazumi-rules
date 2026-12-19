@@ -1,45 +1,45 @@
 {
- "api": "9",
+ "api": "8",
  "type": "anime",
- "name": "量子资源",
- "author": "小鲸鱼",
+ "name": "ziyuan360",
  "version": "1.0",
- "muliSources": false,
+ "muliSources": true,
  "useWebview": false,
- "useNativePlayer": false,
+ "useNativePlayer": true,
  "usePost": false,
  "useLegacyParser": false,
- "adBlocker": false,
- "directConnection": false,
- "baseURL": "https://lzizy.net",
+ "adBlocker": true,
+ "userAgent": "",
+ "baseURL": "https://360zy5.com/",
+ "searchURL": "",
+ "searchList": "",
+ "searchName": "",
+ "searchResult": "",
+ "chapterRoads": "",
+ "chapterResult": "",
  "searchMode": "api",
+ "chapterMode": "api",
  "searchApiConfig": {
   "request": {
    "method": "GET",
-   "url": "https://lzzyapi.com/api.php/provide/vod/",
-   "headers": {},
+   "url": "https://360zy5.com/api.php/provide/vod/",
    "query": {
-    "ac": "list",
+    "ac": "videolist",
     "wd": "@keyword"
-   },
-   "bodyType": "none"
+   }
   },
   "listPath": "$.list[*]",
   "namePath": "$.vod_name",
   "sourcePath": "$.vod_id"
  },
- "chapterMode": "api",
  "chapterApiConfig": {
   "request": {
    "method": "GET",
-   "url": "https://lzzyapi.com/api.php/provide/vod/",
-   "headers": {},
+   "url": "https://360zy5.com/api.php/provide/vod/",
    "query": {
     "ac": "detail",
-    "ids": "@source",
-    "from": "lzm3u8"
-   },
-   "bodyType": "none"
+    "ids": "@source"
+   }
   },
   "format": "delimited",
   "roadNamesPath": "$.list[0].vod_play_from",

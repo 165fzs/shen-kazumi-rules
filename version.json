@@ -1,6 +1,13 @@
 {
- "version": "1.1.0",
- "updated_at": "2026-12-18 23:44:19",
- "rule_count": 22,
- "playability_checked": true
+ "version": "1.2.0",
+ "updated_at": "2026-12-20 06:45:39",
+ "rule_count": 33,
+ "verified_by": "headless_browser_media_sniff",
+ "keywords": [
+  "药屋少女的呢喃",
+  "海贼王",
+  "间谍过家家"
+ ],
+ "candidate_count": 217,
+ "ok_count": 33
 }

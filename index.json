@@ -1,27 +1,11 @@
 [
  {
-  "name": "mgnacg",
-  "version": "1.2",
+  "name": "cyfz",
+  "version": "1.1",
   "useNativePlayer": true,
   "antiCrawlerEnabled": false,
   "author": "",
-  "lastUpdate": 1797604752438
- },
- {
-  "name": "gpjda",
-  "version": "1.0",
-  "useNativePlayer": true,
-  "antiCrawlerEnabled": false,
-  "author": "",
-  "lastUpdate": 1797604752438
- },
- {
-  "name": "omofun",
-  "version": "1.0.1",
-  "useNativePlayer": true,
-  "antiCrawlerEnabled": false,
-  "author": "",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
  },
  {
   "name": "dalvdm",
@@ -29,7 +13,7 @@
   "useNativePlayer": true,
   "antiCrawlerEnabled": false,
   "author": "",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
  },
  {
   "name": "DM84",
@@ -37,55 +21,15 @@
   "useNativePlayer": true,
   "antiCrawlerEnabled": false,
   "author": "",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
  },
  {
-  "name": "mdzy",
-  "version": "1.0",
+  "name": "Fantuan",
+  "version": "3.0",
   "useNativePlayer": true,
   "antiCrawlerEnabled": false,
   "author": "",
-  "lastUpdate": 1797604752438
- },
- {
-  "name": "cyfz",
-  "version": "1.1",
-  "useNativePlayer": true,
-  "antiCrawlerEnabled": false,
-  "author": "",
-  "lastUpdate": 1797604752438
- },
- {
-  "name": "yhdmat",
-  "version": "1.0",
-  "useNativePlayer": true,
-  "antiCrawlerEnabled": false,
-  "author": "",
-  "lastUpdate": 1797604752438
- },
- {
-  "name": "guangsu",
-  "version": "1.0",
-  "useNativePlayer": true,
-  "antiCrawlerEnabled": false,
-  "author": "",
-  "lastUpdate": 1797604752438
- },
- {
-  "name": "fcdm",
-  "version": "1.0",
-  "useNativePlayer": true,
-  "antiCrawlerEnabled": false,
-  "author": "",
-  "lastUpdate": 1797604752438
- },
- {
-  "name": "ant",
-  "version": "0.0.2",
-  "useNativePlayer": true,
-  "antiCrawlerEnabled": false,
-  "author": "",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
  },
  {
   "name": "giriGiriLove",
@@ -93,23 +37,79 @@
   "useNativePlayer": true,
   "antiCrawlerEnabled": false,
   "author": "",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
  },
  {
-  "name": "dmghg",
+  "name": "lzizy",
+  "version": "1.0.1",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "mgnacg",
+  "version": "1.2",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "guangsu",
   "version": "1.0",
   "useNativePlayer": true,
   "antiCrawlerEnabled": false,
   "author": "",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
  },
  {
-  "name": "MXdm",
-  "version": "2.4",
+  "name": "mdzy",
+  "version": "1.0",
   "useNativePlayer": true,
   "antiCrawlerEnabled": false,
   "author": "",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "ziyuan360",
+  "version": "1.0",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "yhdmat",
+  "version": "1.0",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "zakoway",
+  "version": "1.2",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "Animoe",
+  "version": "1.1",
+  "useNativePlayer": false,
+  "antiCrawlerEnabled": false,
+  "author": "氦喵",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "BILFUN",
+  "version": "1.1",
+  "useNativePlayer": false,
+  "antiCrawlerEnabled": false,
+  "author": "氦喵",
+  "lastUpdate": 1797720339000
  },
  {
   "name": "哔咪动漫",
@@ -117,15 +117,39 @@
   "useNativePlayer": false,
   "antiCrawlerEnabled": false,
   "author": "小鲸鱼",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
  },
  {
-  "name": "大千视界",
-  "version": "1.4",
+  "name": "影视森林",
+  "version": "1.0",
+  "useNativePlayer": false,
+  "antiCrawlerEnabled": false,
+  "author": "氦喵",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "樱花动漫",
+  "version": "1.0",
   "useNativePlayer": false,
   "antiCrawlerEnabled": false,
   "author": "小鲸鱼",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "樱花动漫-xyz",
+  "version": "1.0",
+  "useNativePlayer": false,
+  "antiCrawlerEnabled": false,
+  "author": "氦喵",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "海星动漫",
+  "version": "1.0",
+  "useNativePlayer": false,
+  "antiCrawlerEnabled": false,
+  "author": "小鲸鱼",
+  "lastUpdate": 1797720339000
  },
  {
   "name": "路漫漫",
@@ -133,46 +157,110 @@
   "useNativePlayer": false,
   "antiCrawlerEnabled": false,
   "author": "小鲸鱼",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
  },
  {
-  "name": "量子资源",
+  "name": "风车动漫",
+  "version": "1.1",
+  "useNativePlayer": false,
+  "antiCrawlerEnabled": false,
+  "author": "小鲸鱼",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "triomi-acfuns",
   "version": "1.0",
-  "useNativePlayer": false,
+  "useNativePlayer": true,
   "antiCrawlerEnabled": false,
-  "author": "小鲸鱼",
-  "lastUpdate": 1797604752438
+  "author": "Triomi",
+  "lastUpdate": 1797720339000
  },
  {
-  "name": "次元方舟",
-  "version": "1.2",
-  "useNativePlayer": false,
+  "name": "triomi-hmgdm",
+  "version": "1.0",
+  "useNativePlayer": true,
   "antiCrawlerEnabled": false,
-  "author": "小鲸鱼",
-  "lastUpdate": 1797604752438
+  "author": "Triomi",
+  "lastUpdate": 1797720339000
  },
  {
-  "name": "animoe",
+  "name": "triomi-jiujiu",
+  "version": "1.0",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "Triomi",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "triomi-ssrfun",
+  "version": "1.0",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "Triomi",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "triomi-windmill",
+  "version": "1.0",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "Triomi",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "triomi-xdm",
+  "version": "1.0",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "Triomi",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "ant",
+  "version": "0.0.2",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "baimao",
   "version": "1.0",
   "useNativePlayer": true,
   "antiCrawlerEnabled": false,
   "author": "",
-  "lastUpdate": 1797604752438
+  "lastUpdate": 1797720339000
  },
  {
-  "name": "AniWatch",
+  "name": "dmghg",
   "version": "1.0",
-  "useNativePlayer": false,
-  "antiCrawlerEnabled": false,
-  "author": "小鲸鱼",
-  "lastUpdate": 1797604752438
- },
- {
-  "name": "akianime",
-  "version": "1.4",
   "useNativePlayer": true,
   "antiCrawlerEnabled": false,
   "author": "",
-  "lastUpdate": 1797604604000
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "gpjda",
+  "version": "1.0",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "MXdm",
+  "version": "2.4",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "",
+  "lastUpdate": 1797720339000
+ },
+ {
+  "name": "omofun",
+  "version": "1.0.1",
+  "useNativePlayer": true,
+  "antiCrawlerEnabled": false,
+  "author": "",
+  "lastUpdate": 1797720339000
  }
 ]
